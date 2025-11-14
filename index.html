@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📚 Biblioteca Digital</h1>
+
+  <section>
+    <h2>Adicionar Livro</h2>
+    <input type="text" id="campoLivro" placeholder="Digite o título">
+    <button id="botaoAdicionar">Adicionar</button>
+  </section>
+
+  <section>
+    <h2>Buscar Livro</h2>
+    <input type="text" id="campoBusca" placeholder="Palavra-chave">
+    <button id="botaoBuscar">Buscar</button>
+  </section>
+
+  <section>
+    <h2>Ordenar Livros</h2>
+    <button id="botaoOrdenar">Ordenar A → Z</button>
+  </section>
+
+  <section>
+    <h2>Contar por Letra</h2>
+    <input type="text" id="campoLetra" maxlength="1" placeholder="Letra">
+    <button id="botaoContar">Contar</button>
+  </section>
+
+  <section>
+    <h2>Resultado</h2>
+    <ul id="listaLivros"></ul>
+    <p id="textoResultado"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
